@@ -1,0 +1,48 @@
+<resources>
+    <string name="app_name">My Notes App</string>
+    
+    <!-- Image Picker Dialog -->
+    <string name="select_image_source">Select Image Source</string>
+    <string name="choose_image_source_description">Choose how you want to add an image to your note:</string>
+    <string name="camera">Camera</string>
+    <string name="gallery">Gallery</string>
+    <string name="cancel">Cancel</string>
+    
+    <!-- Note Detail Screen -->
+    <string name="new_note">New Note</string>
+    <string name="edit_note">Edit Note</string>
+    <string name="title_optional">Title (Optional)</string>
+    <string name="content">Content</string>
+    <string name="back">Back</string>
+    <string name="delete_note">Delete Note</string>
+    <string name="save_note">Save Note</string>
+    <string name="image_attachment">Image Attachment</string>
+    <string name="note_image">Note Image</string>
+    <string name="image_not_found">Image not found</string>
+    <string name="change_image">Change Image</string>
+    <string name="remove">Remove</string>
+    <string name="attach_image">Attach Image</string>
+    <string name="remove_image">Remove Image</string>
+    <string name="last_modified">Last modified: %1$s</string>
+    
+    <!-- Notes List Screen -->
+    <string name="my_notes">My Notes</string>
+    <string name="add_note">Add Note</string>
+    <string name="no_notes_yet">No notes yet</string>
+    <string name="create_first_note_hint">Tap the + button to create your first note</string>
+    
+    <!-- Permission Handler -->
+    <string name="permissions_required">Permissions Required</string>
+    <string name="open_settings_description">Please open app settings and grant required permissions.</string>
+    <string name="open_settings">Open Settings</string>
+    <string name="permission_rationale">Camera and storage permissions are needed to attach images to your notes.</string>
+    <string name="grant_permissions">Grant Permissions</string>
+    
+    <!-- Content Descriptions -->
+    <string name="camera_content_description">Camera</string>
+    <string name="gallery_content_description">Gallery</string>
+    <string name="attached_image_content_description">Attached Image</string>
+    
+    <!-- Additional strings -->
+    <string name="untitled">Untitled</string>
+</resources>
